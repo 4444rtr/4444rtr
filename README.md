@@ -20,7 +20,7 @@
 </table>
 
 # Hey, I am Yash Khanduja
-### SWE Candidate | CS Undergrad w/ a Diploma in Software Development
+### SWE Candidate | CS Undergrad
 
 <p align="left"> 
   <img src="https://komarev.com/ghpvc/?username=purist00&label=Profile%20views&color=0e75b6&style=flat" alt="purist00" /> 
@@ -28,7 +28,7 @@
 
 ---
 
-- 🛠️ I’m currently working on **miniLegder (Venmo Like Backend Ledger Engine)**
+- 🛠️ I’m currently working on **Shardio - Network Engine**
 - 🧠 I’m currently learning **Agentic Python | Systems Programming with C++**
 
 ### Connect with me:
@@ -65,4 +65,4 @@
   <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> 
 </p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ykh2000&" alt="ykh2000" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=4444rtr&" alt="4444rtr" /></p>
