@@ -13,7 +13,7 @@
     <td>
       <!-- Here is the updated link using your image -->
       <a href="https://cses.fi/user/434476" target="_blank">
-        <img src="./Screenshot 2026-07-14 at 8.41.48 AM.png" alt="CSES" height="25" width="60" style="background-color: transparent;" />
+        < alt="CSES" height="25" width="60" style="background-color: transparent;" />
       </a>
     </td>
   </tr>
